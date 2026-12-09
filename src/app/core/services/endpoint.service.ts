@@ -108,6 +108,7 @@ export class EndpointService {
   private readonly countryNames: Record<CountryCode, string> = {
     ARG: 'Argentina',
     ECU: 'Ecuador',
+    DOM: 'Republica_Dominica',
     CHL: 'Chile',
     GTM: 'Guatemala',
     PER: 'Peru'

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16">
+  <!-- Cuadrante superior-izquierda: azul -->
+  <rect x="0" y="0" width="10" height="6" fill="#002D9E"/>
+  <!-- Cuadrante superior-derecha: rojo -->
+  <rect x="14" y="0" width="10" height="6" fill="#CE1126"/>
+  <!-- Cuadrante inferior-izquierda: rojo -->
+  <rect x="0" y="10" width="10" height="6" fill="#CE1126"/>
+  <!-- Cuadrante inferior-derecha: azul -->
+  <rect x="14" y="10" width="10" height="6" fill="#002D9E"/>
+  <!-- Cruz blanca vertical -->
+  <rect x="10" y="0" width="4" height="16" fill="#FFFFFF"/>
+  <!-- Cruz blanca horizontal -->
+  <rect x="0" y="6" width="24" height="4" fill="#FFFFFF"/>
+  <!-- Escudo central simplificado (círculo blanco con borde) -->
+  <circle cx="12" cy="8" r="2.5" fill="#FFFFFF" stroke="#002D9E" stroke-width="0.5"/>
+</svg>

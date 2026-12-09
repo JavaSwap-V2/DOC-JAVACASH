@@ -22,7 +22,7 @@ export const es = {
   },
   meta: {
     title: 'JavaCash - Documentación de la API',
-    description: 'Documentación oficial de la API de JavaCash para integración de pagos en Argentina, Ecuador, Chile, Guatemala y Perú.'
+    description: 'Documentación oficial de la API de JavaCash para integración de pagos en Argentina, República Dominicana, Ecuador, Chile, Guatemala y Perú.'
   },
   country: {
     accountTypes: {
@@ -231,7 +231,7 @@ export const es = {
       fastTitle: 'Rápido y Seguro',
       fastDesc: 'Procesa pagos de manera ágil con la máxima seguridad en cada transacción.',
       coverageTitle: 'Cobertura regional',
-      coverageDesc: 'Operaciones en Argentina, Ecuador, Chile, Guatemala y Perú con soporte de moneda local.',
+      coverageDesc: 'Operaciones en Argentina, República Dominicana, Ecuador, Chile, Guatemala y Perú con soporte de moneda local.',
       integrationTitle: 'Fácil Integración',
       integrationDesc: 'API REST simple y bien documentada con ejemplos en múltiples lenguajes.',
       secureTitle: 'API Key Segura',
@@ -336,7 +336,7 @@ export const es = {
     minutes: '15 minutos',
     nextNavAria: 'Navegación a próximas secciones',
     rateLimitsFooterText: 'Estos límites aplican a todos los países por igual y pueden ajustarse según el plan de servicio contratado.',
-    rateLimitsNoteHtml: 'Cada respuesta incluye las cabeceras estándar <code>RateLimit-Limit</code>, <code>RateLimit-Remaining</code> y <code>RateLimit-Reset</code> para que puedas monitorear tu consumo. El límite es el mismo en Argentina, Ecuador, Chile, Guatemala y Perú.',
+    rateLimitsNoteHtml: 'Cada respuesta incluye las cabeceras estándar <code>RateLimit-Limit</code>, <code>RateLimit-Remaining</code> y <code>RateLimit-Reset</code> para que puedas monitorear tu consumo. El límite es el mismo en Argentina, República Dominicana, Ecuador, Chile, Guatemala y Perú.',
     rateLimitsTableAria: 'Límites de peticiones a la API',
     requestsPerIp: '10.000 peticiones por IP',
     sandboxDashboardV1: '<strong>Dashboard Sandbox V1:</strong>',
@@ -538,7 +538,7 @@ export const es = {
     nextErrorsText: 'Aprende a manejar errores de la API',
     envTableEnv: 'Entorno',
     envTableProd: 'Producción',
-    envTableProdSource: 'Dashboard del país (Argentina, Ecuador, Chile, Guatemala o Perú)',
+    envTableProdSource: 'Dashboard del país (Argentina, República Dominicana, Ecuador, Chile, Guatemala o Perú)',
     envTableProdUse: 'Transacciones reales con dinero real',
     envTableTest: 'Pruebas',
     envTableTestSourceHtml: 'Dashboard de Sandbox (<code>stagin.javacash.finance</code>)',
