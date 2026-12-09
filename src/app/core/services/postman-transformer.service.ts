@@ -176,6 +176,7 @@ export class PostmanTransformerService {
   private readonly countryBaseUrls: Record<string, string> = {
     argentina: 'https://api-ar.javacash.finance',
     ecuador: 'https://api-ec.javacash.finance',
+    dominicana: 'https://api-do.javacash.finance',
     chile: 'https://api-cl.javacash.finance',
     guatemala: 'https://api-gt.javacash.finance',
     peru: 'https://api-pe.javacash.finance'
@@ -183,13 +184,14 @@ export class PostmanTransformerService {
 
   /**
    * Textos propios de un país que reemplazan a los compartidos. En Guatemala,
-   * Ecuador y Argentina el alta de payin y payout acepta el header opcional
-   * Idempotency-Key (todavía no rige en Chile ni Perú).
+   * Ecuador, República Dominicana y Argentina el alta de payin y payout acepta
+   * el header opcional Idempotency-Key (todavía no rige en Chile ni Perú).
    */
   private readonly countryDescriptionKeys: Record<string, Record<string, string>> = {
     guatemala: { 'payin-registrar': 'registerPayinIdempotency', 'payout-registrar': 'registerPayoutIdempotency' },
     ecuador: { 'payin-registrar': 'registerPayinIdempotency', 'payout-registrar': 'registerPayoutIdempotency' },
-    argentina: { 'payin-registrar': 'registerPayinIdempotency', 'payout-registrar': 'registerPayoutIdempotency' }
+    argentina: { 'payin-registrar': 'registerPayinIdempotency', 'payout-registrar': 'registerPayoutIdempotency' },
+    dominicana: { 'payin-registrar': 'registerPayinIdempotency', 'payout-registrar': 'registerPayoutIdempotency' }
   };
 
   private readonly countryFieldKeys: Record<string, Record<string, string>> = {};

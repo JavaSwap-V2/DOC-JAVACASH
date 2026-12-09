@@ -113,7 +113,7 @@ export interface EndpointGroup {
 // Configuración por País
 // ============================================
 
-export type CountryCode = 'ARG' | 'ECU' | 'CHL' | 'GTM' | 'PER';
+export type CountryCode = 'ARG' | 'ECU' | 'DOM' | 'CHL' | 'GTM' | 'PER';
 
 /**
  * Documento de identidad que la API espera en `userIdentificationNumber`.
@@ -288,6 +288,46 @@ export const COUNTRIES: Record<CountryCode, Country> = {
       }
     ]
   },
+  DOM: {
+    code: 'DOM',
+    name: 'República Dominicana',
+    fullName: 'República Dominicana',
+    currency: 'DOP',
+    currencySymbol: 'RD$',
+    flag: '🇩🇴',
+    flagCode: 'do',
+    baseUrl: 'https://api-do.javacash.finance',
+    dashboardUrl: 'https://republicadominicana.javacash.finance',
+    checkoutUrl: 'https://javacash.finance',
+    locale: 'es-DO',
+    timezone: 'America/Santo_Domingo',
+    available: true,
+    identification: {
+      label: 'Cédula / RNC',
+      example: '00123456789',
+      hint: 'Cédula de identidad y electoral o RNC, sin guiones'
+    },
+    accountTypes: {
+      savings: 'country.accountTypes.savings',
+      checking: 'country.accountTypes.checking'
+    },
+    exampleBank: 'Banco Popular Dominicano',
+    examplePhone: '8095551234',
+    methods: [
+      {
+        id: 'transfer',
+        name_method: 'country.methods.transferencia.name',
+        logo: null,
+        description: 'country.methods.transferencia.description'
+      },
+      {
+        id: 'efectivo',
+        name_method: 'country.methods.efectivo.name',
+        logo: null,
+        description: 'country.methods.efectivo.description'
+      }
+    ]
+  },
   CHL: {
     code: 'CHL',
     name: 'Chile',
@@ -411,6 +451,7 @@ export const COUNTRIES: Record<CountryCode, Country> = {
 export const COUNTRY_LIST: Country[] = [
   COUNTRIES.ARG,
   COUNTRIES.ECU,
+  COUNTRIES.DOM,
   COUNTRIES.CHL,
   COUNTRIES.GTM,
   COUNTRIES.PER

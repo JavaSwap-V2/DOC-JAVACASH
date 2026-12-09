@@ -21,7 +21,7 @@ export const en: TranslationDictionary = {
   },
   meta: {
     title: 'JavaCash - API Documentation',
-    description: 'Official JavaCash API documentation for payment integration in Argentina, Ecuador, Chile, Guatemala and Peru.'
+    description: 'Official JavaCash API documentation for payment integration in Argentina, Dominican Republic, Ecuador, Chile, Guatemala and Peru.'
   },
   country: {
     accountTypes: {
@@ -230,7 +230,7 @@ export const en: TranslationDictionary = {
       fastTitle: 'Fast and Secure',
       fastDesc: 'Process payments quickly with the highest security in every transaction.',
       coverageTitle: 'Regional coverage',
-      coverageDesc: 'Operations in Argentina, Ecuador, Chile, Guatemala and Peru with local currency support.',
+      coverageDesc: 'Operations in Argentina, Dominican Republic, Ecuador, Chile, Guatemala and Peru with local currency support.',
       integrationTitle: 'Easy Integration',
       integrationDesc: 'Simple, well-documented REST API with examples in multiple languages.',
       secureTitle: 'Secure API Key',
@@ -335,7 +335,7 @@ export const en: TranslationDictionary = {
     minutes: '15 minutes',
     nextNavAria: 'Navigation to next sections',
     rateLimitsFooterText: 'These limits apply equally to all countries and may be adjusted according to the contracted service plan.',
-    rateLimitsNoteHtml: 'Every response includes the standard <code>RateLimit-Limit</code>, <code>RateLimit-Remaining</code> and <code>RateLimit-Reset</code> headers so you can monitor your usage. The limit is the same in Argentina, Ecuador, Chile, Guatemala and Peru.',
+    rateLimitsNoteHtml: 'Every response includes the standard <code>RateLimit-Limit</code>, <code>RateLimit-Remaining</code> and <code>RateLimit-Reset</code> headers so you can monitor your usage. The limit is the same in Argentina, Dominican Republic, Ecuador, Chile, Guatemala and Peru.',
     rateLimitsTableAria: 'API request limits',
     requestsPerIp: '10,000 requests per IP',
     sandboxDashboardV1: '<strong>Sandbox Dashboard V1:</strong>',
@@ -537,7 +537,7 @@ export const en: TranslationDictionary = {
     nextErrorsText: 'Learn how to handle API errors',
     envTableEnv: 'Environment',
     envTableProd: 'Production',
-    envTableProdSource: 'Country dashboard (Argentina, Ecuador, Chile, Guatemala or Peru)',
+    envTableProdSource: 'Country dashboard (Argentina, Dominican Republic, Ecuador, Chile, Guatemala or Peru)',
     envTableProdUse: 'Real transactions with real money',
     envTableTest: 'Testing',
     envTableTestSourceHtml: 'Sandbox dashboard (<code>stagin.javacash.finance</code>)',
